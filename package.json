@@ -1,0 +1,46 @@
+{
+  "name": "ai-client-acquisition",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Autonomous AI Client Acquisition & Lead Generation System for an Independent Website Developer",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "worker": "tsx --env-file=.env src/worker.ts",
+    "db:init": "tsx --env-file=.env scripts/init-db.ts",
+    "discover": "tsx --env-file=.env scripts/run-discovery.ts",
+    "test": "tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@google/genai": "^3.5.0",
+    "cheerio": "^1.0.0",
+    "clsx": "^2.1.1",
+    "exceljs": "^4.4.0",
+    "googleapis": "^148.0.0",
+    "imapflow": "^1.0.175",
+    "lucide-react": "^0.475.0",
+    "mailparser": "^3.7.2",
+    "next": "^15.3.3",
+    "node-cron": "^3.0.3",
+    "nodemailer": "^6.10.0",
+    "pg": "^8.13.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwind-merge": "^3.0.2",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/node": "^22.13.0",
+    "@types/node-cron": "^3.0.11",
+    "@types/nodemailer": "^6.4.17",
+    "@types/pg": "^8.11.11",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tailwindcss": "^4.0.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}
